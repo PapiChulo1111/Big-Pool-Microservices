@@ -1,0 +1,1 @@
+Error: Invalid command. Use 'GET_UTC' or 'CONVERT:...'.
